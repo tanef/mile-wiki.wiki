@@ -5,9 +5,7 @@
 * [Introduction](#introduction)
 * [Node Setup](#node-setup)
 * [Minting Premium](#minting-premium)
-* [Mile Shell Commands](Mile-Shell-Commands)
-* [Mile Shell Commands](Mile-Shell-Commands#shell-version)
-* [[Mile Shell Commands|Mile Shell Commands]]
+* [Mile Shell Commands](mile-shell-commands#mile-shell-commands)
 * [Join Mile Testnet](#join-mile-testnet)
 * [FAQ](#faq)
 
