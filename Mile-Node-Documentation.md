@@ -96,4 +96,4 @@ Replace existing mainnet genesis block:
 $ cp -f ./genesis_block_testnet.txt  /etc/mile/genesis_block.txt 
 ```
 
-You can use Mile Shell to manage your test node. [Test Wallet]( https://wallet.testnet.mile.global) for managing your wallet as well as [test Explorer](https://explorer.testnet.mile.global) for blockchain monitoring are also avaliable in testnet.
+You can use Mile Shell to manage your test node. [Testnet Wallet]( https://wallet.testnet.mile.global) for managing your wallet as well as [Testnet Explorer](https://explorer.testnet.mile.global) for blockchain monitoring are also avaliable in testnet.
