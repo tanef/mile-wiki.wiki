@@ -25,11 +25,11 @@ Unregistered node. It doesn't take part in blockchain consensus, doesn't receive
 
 To run a node your node host must comply with certain [requirements](#requirements).
 
-To set up [active (consesus) node](#active-consensus-node) you need to go trough these steps:
+To set up [active (consensus) node](#active-consensus-node) you need to go trough these steps:
 
-1. [Download and install Mile Node And Mile Shell](#download-and-install-mile-node-and-mile-node-shell)
-2. [Launch Mile Node And Mile Shell](#launch-mile-node-and-mile-shell)
-3. [Register node](#node-registration) 
+1. [Install Mile Node and Mile Shell with RPM](installation-with-rpm) or [YUM](installation-with-yum)
+2. [Launch Mile Node and Mile Shell](launch-mile-node-and-mile-shell)
+3. [Register node](mile-shell-commands#register-node) 
 
 To set up [passive node](#passive-node) you need only steps 1—2.
 
@@ -41,17 +41,17 @@ To set up [passive node](#passive-node) you need only steps 1—2.
 
 * System:
 
- | Minimum | Recommended |
- |:-------:| :----------:|
- |2 GB RAM|8 GB RAM|
- |1 CPU core|8 CPU cores|
- |60GB HDD|512GB SDD|
+ | Minimum  | Recommended |
+ |:--------:| :----------:|
+ |2 GB RAM  |8 GB RAM     |
+ |1 CPU core|8 CPU cores  |
+ |60GB HDD  |512GB SDD    |
  
 * Static IP address (only for active nodes).
 
 ### Download And Install Mile Node And Mile Shell
 
-You can install Mile Node and Mile Shell using package managers like [RPM](#RPM) or [YUM](#YUM). 
+You can install Mile Node and Mile Shell using package managers like [RPM](installation-with-rpm) or [YUM](installation-with-yum).
 
 Main-net Genesis Block is included in the package.
 
