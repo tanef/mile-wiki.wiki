@@ -1,5 +1,3 @@
-# Launch Mile Node and Mile Shell
-
 ## Start/stop Mile Node service
 
 Start Mile Node
