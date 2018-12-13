@@ -1,4 +1,4 @@
-# Download And Install Mile Node And Mile Shell Using RPM
+# Install Mile Node And Mile Shell with RPM
 
 To get the latest Mile Node and Mile Shell versions check [GitHub repository](https://github.com/mile-core/mile-files).
 
