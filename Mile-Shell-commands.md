@@ -1,5 +1,3 @@
-# Mile Shell Commands
-
 * [Start Shell Options](#start-shell-options)
 * [Help](#help)
 * [Settings](#settings)
