@@ -4,37 +4,28 @@ To get the latest Mile Node and Mile Shell versions check [GitHub repository](ht
 
 ## Install Mile Node
 
-Domnload and install Mile Node:
+Download and install Mile Node:
 
 ```
 $ rpm -ivh https://github.com/mile-core/mile-files/blob/master/mile-<version>.x86_64.rpm?raw=true
 ```
-Where `<version>` is the version of Mile Node.
+Where `<version>` is the version of Mile Node (e.g. `0.4x-56`).
 
-***Example:***
-
-```
-$ rpm -ivh https://github.com/mile-core/mile-files/blob/master/mile-0.4x-56.x86_64.rpm?raw=true
-```
-install Mile Node ver. 0.4x-56
-<br>
-<br>
-
-Check Mile Node installations:
+Check Mile Node installation:
 
 ```
 $ rpm -qi mile
 ```
 
-### Other Options
+### Install Mile Node from local RPM package
 
-Mile Node download only: 
+Download required version from GitHub:
 
 ```
 $ wget -O mile-<version>.x86_64.rpm https://github.com/mile-core/mile-files/blob/master/mile-<version>.x86_64.rpm?raw=true
 ```
 
-Install previously downloaded Mile Node:
+Install downloaded version of Mile Node:
 
 ```
 $ rpm -ivh mile-<version>.x86_64.rpm
@@ -46,9 +37,9 @@ Update Mile Node (in case Mile Node was installed before):
 $ rpm -Uvh https://github.com/mile-core/mile-files/blob/master/mile-<version>.x86_64.rpm?raw=true
 ```
 
-**In this section** `<version>` **is the version of Mile Node** (e.g. ver. `0.4x-56`)
+Where `<version>` is the version of Mile Node (e.g. `0.4x-56`)
 
-Unistall Mile Node:
+### Uninstall Mile Node
 
 ```
 $ rpm -e mile
@@ -56,38 +47,29 @@ $ rpm -e mile
 
 ## Install Mile Shell 
 
-Domnload and install Mile Shell:
+Download and install Mile Shell:
 
 ```
 $ rpm -ivh https://github.com/mile-core/mile-files/blob/master/mileshell-<version>.x86_64.rpm?raw=true
 ```
+Where `<version>` is the version of Mile Shell. (e.g. `0.4x-4`)
 
-Where `<version>` is the version of Mile Shell.
 
-***Example:***
-
-```
-$ rpm -ivh https://github.com/mile-core/mile-files/blob/master/mileshell-0.4x-4.x86_64.rpm?raw=true
-```
-will install Mile Shell ver. 0.4x-4
-<br>
-<br>
-
-Check Mile Shell installations:
+Check Mile Shell installation:
 
 ```
 $ rpm -qi mileshell
 ```
 
-### Other Options
+### Install Mile Shell from local RPM package
 
-Mile Shell download only: 
+Download required version from GitHub:
 
 ```
 $ wget -O mileshell-<version>.x86_64.rpm https://github.com/mile-core/mile-files/blob/master/mileshell-<version>.x86_64.rpm?raw=true
 ```
 
-Install previously downloaded Mile Shell:
+Install downloaded version of Mile Shell:
 
 ```
 $ rpm -ivh mileshell-<version>.x86_64.rpm
@@ -98,9 +80,9 @@ Update Mile Shell (in case Mile Shell was installed before):
 ```
 $ rpm -Uvh https://github.com/mile-core/mile-files/blob/master/mileshell-<version>.x86_64.rpm?raw=true
 ```
-**In this section** `<version>` **is the version of Mile Shell** (e.g. ver. `0.4x-4`)
+Where `<version>` is the version of Mile Shell (e.g. `0.4x-4`).
 
-Unistall Mile Shell:
+### Uninstall Mile Shell:
 
 ```
 $ rpm -e mileshell
