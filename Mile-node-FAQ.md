@@ -1,5 +1,3 @@
-# Mile Node FAQ
-
 ## Can I run a node if I don't have MILE or XDR?
 
 You can run a node without locking MILE or XDR in [passive](mile-node-documentation#passive node) mode, i.e. the node receive the full blockchain, but doesn't receive minting premium and it can't vote for MILE/XDR rate. 
