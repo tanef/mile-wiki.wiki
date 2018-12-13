@@ -92,7 +92,7 @@ This command will lock MILE and emit XDR in your wallet in amount corresponding 
 
 You can start emission with any amount in MILE. You will not be able to issue XDR with MILE if you have already locked MILE in this wallet. 
 
-For more information about *emission transaction* command see [Mile Shell Commands](#emission). 
+For more information about *emission transaction* command see [Mile Shell Commands](mile-shell-commands#emission). 
 
 ## Register Node
 
@@ -107,10 +107,10 @@ Where:<br>
 
 This command will register an active node on specified IP address with selected amount of XDR as a deposit with no commission fee for this transaction. 
 
-The amount of XDR set during registration will be locked in the wallet, therefore it will not be possible to make any transactions with this amount unless you [unregister the node](#unregister-node) (commission fee of 10 XDR is charged for that operation).
+The amount of XDR set during registration will be locked in the wallet, therefore it will not be possible to make any transactions with this amount unless you [unregister the node](mile-shell-commands#unregister-node) (commission fee of 10 XDR is charged for that operation).
 
 **Note:** The amount of XDR deposited to register the node can only be set once and can not be updated for this node. To update the amount of XDR you need to unregister node and then register it again.
 
-For more information about *register node* command see [Mile Shell Commands](#register-node). 
+For more information about *register node* command see [Mile Shell Commands](mile-shell-commands#register-node). 
 
 Upon completion of registration check your [wallet state](#check-wallet-state) to make sure tag "Node" and node IP address appeared in your wallet.
