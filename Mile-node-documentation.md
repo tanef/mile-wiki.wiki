@@ -1,5 +1,3 @@
-# Mile Node Documentation 
-
 * [Introduction](#introduction)
 * [Node Setup](#node-setup)
 * [Minting Premium](#minting-premium)
