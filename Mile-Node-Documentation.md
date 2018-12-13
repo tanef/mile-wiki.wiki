@@ -29,7 +29,7 @@ To set up [active (consensus) node](#active-consensus-node) you need to go troug
 
 1. [Install Mile Node and Mile Shell with RPM](installation-with-rpm) or [YUM](installation-with-yum)
 2. [Launch Mile Node and Mile Shell](launch-mile-node-and-mile-shell)
-3. [Register node](mile-shell-commands#register-node) 
+3. [Register node](node-registration) 
 
 To set up [passive node](#passive-node) you need only steps 1—2.
 
