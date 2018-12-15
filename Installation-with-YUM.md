@@ -4,7 +4,7 @@
 ## Install from remote repository
 ### Add Mile YUM repository
 
-Create mile.repo file ...
+Create mile.repo file...
 ```
 $ vi /etc/yum.repos.d/mile.repo
 ```
