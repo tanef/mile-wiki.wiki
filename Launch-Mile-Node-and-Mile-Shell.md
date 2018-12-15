@@ -24,7 +24,7 @@ You can either start Mile Shell on node host or on remote host.
 
 Mile Shell connects to Mile Node through [JSON-RPC v1.0](https://www.jsonrpc.org/specification_v1) protocol.  
 
-By default the connection will be established through raw protocol (JSON-RPC over TCP). **Currently full Mile Node functionality is supported only through JSON-RPC over HTTP/HTTPS protocol.** To connect through the HTTP/HTTPS protocol you'll need to configure Mile Node.
+By default the connection will be established through raw protocol (JSON-RPC over TCP). **Currently full Mile Node functionality is supported only through JSON-RPC over HTTP/HTTPS protocol.** To connect through the HTTP/HTTPS protocol you'll need to manually configure Mile Node.
 
 ### Configure Mile Node to run Shell through the HTTP/HTTPS protocol
 
