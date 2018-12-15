@@ -31,7 +31,7 @@ $ yum install mileshell
 
 ## Download packages manually and install
 
-To get the latest Mile Node and Mile Shell versions manually check [GitHub repository](https://github.com/mile-core/mile-files).
+To get the latest Mile Node and Mile Shell versions check [GitHub repository](https://github.com/mile-core/mile-files).
 
 ### Download Mile Node package from GitHub: 
 
