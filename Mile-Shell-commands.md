@@ -420,7 +420,7 @@ Output: transaction digest.
 
 To register a node you need to lock 10 000—100 000 XDR on the node. 
 
-This command will register an [active node](#active-consesus-node) on specified IP address with selected amount of XDR as a deposit with no commission fee for this transaction. 
+This command will register an [active node](mile-node-documentation#active-consesus-node) on specified IP address with selected amount of XDR as a deposit with no commission fee for this transaction. 
 
 The amount of XDR set during registration will be locked in the wallet, therefore it will not be possible to make any transactions with this amount unless you unregister the node (commission fee of 10 XDR is charged for that operation).
 
@@ -439,7 +439,7 @@ Where:<br>
 
 Output: transaction digest.
 
-This command will unregister the active node and unlock the amount of XDR deposited during node registration. The node will run as a [passive node](#passive-node).
+This command will unregister the active node and unlock the amount of XDR deposited during node registration. The node will run as a [passive node](mile-node-documentation#passive-node).
 
 **Note:** 10 XDR will be charged as a commission fee for this trabsaction. 
 
