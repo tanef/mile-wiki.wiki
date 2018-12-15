@@ -9,7 +9,7 @@
 ## Start Shell Options
 
 ```
-shell.chaos
+$ shell.chaos
 ```
 Options:<br>
 `-h [ --help ]` - show help screen<br>
@@ -26,7 +26,7 @@ Options:<br>
 To see Mile Shell help commands type: 
 
 ```
-help
+[chaos@mile]> help
 ```
 
 Output:
@@ -54,19 +54,19 @@ Type:<br>
 ## Settings
 
 * [`shell version`](#shell-version)
-* [`shell set block event disable|enable`](#blockchain-event-enable/disable)
-* [`shell set show transaction digest disable|enable`](#transaction-digest-enable-disable)
+* [`shell set block event disable|enable`](#blockchain-event-enabledisable)
+* [`shell set show transaction digest disable|enable`](#transaction-digest-enabledisable)
 * [`shell settings`](#shell-settings)
 
 ### Shell Version
 
 ```
-shell version
+[chaos@mile]> shell version
 ```
 Output:
 
 ```
-Blockchain verion   : <blockchain version>
+Blockchain version  : <blockchain version>
 Shell version       : <shell version>
 Git branch          : <git branch>
 Git commit hash     : <hash>
@@ -78,21 +78,21 @@ Network lib version : <lib version>
 ### Blockchain event enable/disable
 
 ```
-shell set block event disable|enable
+[chaos@mile]> shell set block event disable|enable
 ```
 `disable` or `enable` event message when new block is created.
 
 ### Transaction digest enable/disable
 
 ```
-shell set show transaction digest disable|enable
+[chaos@mile]> shell set show transaction digest disable|enable
 ```
 `disable` or `enable` event message when transaction is created.
 
 ### Shell settings
 
 ```
-shell settings
+[chaos@mile]> shell settings
 ```
 
 Show status of shell settings.
@@ -123,7 +123,7 @@ Show transaction digest : <enable/disable>
 ### Create local wallet
 
 ```
-create local wallet <wallet_name> [password <password>]
+[chaos@mile]> create local wallet <wallet_name> [password <password>]
 ```
 Where:<br>
 `<wallet_name>` – wallet name you want to set<br>
@@ -134,7 +134,7 @@ Create new local wallet.
 ### Create local wallet from keys
 
 ```
-create local wallet from keys <wallet_name> public key <public_key> private key <private_key> [password <password>]
+[chaos@mile]> create local wallet from keys <wallet_name> public key <public_key> private key <private_key> [password <password>]
 ```
 Where:<br>
 `<wallet_name>` – wallet name you want to set<br>
@@ -145,7 +145,7 @@ Where:<br>
 ### Get local wallet keys
 
 ```
-get local wallet keys <wallet_name> [password <password>]
+[chaos@mile]> get local wallet keys <wallet_name> [password <password>]
 ```
 Where:<br>
 `<wallet_name>` – existing local wallet name<br>
@@ -164,7 +164,7 @@ Public Key : "xxxx"
 ### Delete local wallet
 
 ```
-no local wallet <wallet_name> [password <password>]
+[chaos@mile]> no local wallet <wallet_name> [password <password>]
 ```
 Where:<br>
 `<wallet_name>` – local wallet name<br>
@@ -173,7 +173,7 @@ Where:<br>
 ### Delete local wallet password
 
 ```
-no password local wallet <wallet_name> password <password>
+[chaos@mile]> no password local wallet <wallet_name> password <password>
 ```
 Where:<br>
 `<wallet_name>` – local wallet name<br>
@@ -182,7 +182,7 @@ Where:<br>
 ### Change password for local wallet
 
 ```
-change password local wallet <wallet_name> [old password <password>] [new password <password>]
+[chaos@mile]> change password local wallet <wallet_name> [old password <password>] [new password <password>]
 ```
 Where:<br>
 `<wallet_name>` – local wallet name<br>
@@ -192,7 +192,7 @@ Where:<br>
 ### Get local wallet state
 
 ```
-get local wallet state <wallet_name>
+[chaos@mile]> get local wallet state <wallet_name>
 ```
 Where:<br>
 `<wallet_name>` – local wallet name<br>
@@ -216,7 +216,7 @@ Is transactions exist   : "yes"
 ### Get local wallet transactions
 
 ```
-get local wallet transaction <wallet> count <count>
+[chaos@mile]> get local wallet transaction <wallet> count <count>
 ```
 Where:<br>
 `<wallet>` – local wallet name<br>
@@ -228,7 +228,7 @@ Shows list of transactions made with this local wallet.
 ### Get local wallet list
 
 ```
-get local wallet list
+[chaos@mile]> get local wallet list
 ```
 Shows list of local wallets.
 
@@ -252,12 +252,12 @@ Output:
 * [`get block by digest <Digest>`](#get-block-by-digest)
 * [`get block by id <N>`](#get-block-by-id)
 * [`sync blockchain`](#sync-blockchain)
-* [`sync blockchain manual <node_list>`](#sync_blockchain_manually)
+* [`sync blockchain manual <node_list>`](#sync-blockchain-manually)
 
 ### Get wallet state by public key
 
 ```
-get wallet state key <public_address>
+[chaos@mile]> get wallet state key <public_address>
 ```
 Where:<br>
 `<public_address>` – public key of a wallet
@@ -284,7 +284,7 @@ Where:<br>
 ### Get wallet transactions by public key
 
 ```
-get wallet transaction key <public_address> count <count>
+[chaos@mile]> get wallet transaction key <public_address> count <count>
 ```
 Where:<br>
 `<public_address>` – public key of a wallet<br>
@@ -295,7 +295,7 @@ Shows list of transactions made with this local wallet.
 ### Blockchain state
 
 ```
-get blockchain state
+[chaos@mile]> get blockchain state
 ```
 This command shows the blockchain state.
 
@@ -320,7 +320,7 @@ Mile courses              : "<the current MILE/XDR rate>"
 ### Get blockchain info
 
 ```
-get blockchain info
+[chaos@mile]> get blockchain info
 ```
 
 Output:
@@ -336,21 +336,21 @@ Supported assets          : "xdr tokens, mile tokens"
 ### Get list of nodes
 
 ```
-get blockchain nodes
+[chaos@mile]> get blockchain nodes
 ```
 Shows the list of all active nodes with associated wallets and IP addresses. 
 
 ### Get current block ID
 
 ```
-get blockchain current block id
+[chaos@mile]> get blockchain current block id
 ```
 Shows current block ID.
 
 ### Get block by digest
 
 ```
-get block by digest <Digest>
+[chaos@mile]> get block by digest <Digest>
 ```
 Where:<br>
 `<Digest>` – is the Digest of the block<br>
@@ -360,7 +360,7 @@ Shows full info about the block.
 ### Get block by ID
 
 ```
-get block by digest id <N>
+[chaos@mile]> get block by digest id <N>
 ```
 Where:<br>
 `<N>` – is the ID of the block<br>
@@ -369,8 +369,10 @@ Shows full info about the block.
 
 ### Sync blockchain
 
+*TODO: complete this section*
+
 ```
-sync blockchain [regular | fast]
+[chaos@mile]> sync blockchain [regular|fast]
 ```
 Where:<br>
 `regular` – **??????**<br>
@@ -380,8 +382,10 @@ Where:<br>
  
 ### Sync blockchain manually
 
+*TODO: complete this section*
+
 ```
-sync blockchain manual <node_list>
+[chaos@mile]> sync blockchain manual <node_list>
 ```
 Where:<br>
 `<node-list>` – **??????**<br>
@@ -402,7 +406,7 @@ Where:<br>
 ### Register node
 
 ```
-register node with amount transaction local|node wallet <wallet_name> address <address> amount <amount> [password <password>]
+[chaos@mile]> register node with amount transaction local|node wallet <wallet_name> address <address> amount <amount> [password <password>]
 ```
 Where:<br> 
 `local` - local wallet<br>
@@ -425,7 +429,7 @@ The amount of XDR set during registration will be locked in the wallet, therefor
 ### Unregister node
 
 ```
-unregister node transaction local|node wallet <wallet_name> [password <password>]
+[chaos@mile]> unregister node transaction local|node wallet <wallet_name> [password <password>]
 ```
 Where:<br> 
 `local` - local wallet<br>
@@ -442,7 +446,7 @@ This command will unregister the active node and unlock the amount of XDR deposi
 ### Emission
 
 ```
-emission transaction [mile|xdr] local|node <wallet_names> [password <password>]
+[chaos@mile]> emission transaction [mile|xdr] local|node <wallet_names> [password <password>]
 ```
 Where:<br> 
 `mile` - lock MILE tokens to issue XDR<br>
@@ -461,19 +465,19 @@ Output: transaction digest.
 Example:
 
 ```
-emission transaction mile local <your_wallet_name> password <xxxx>
+[chaos@mile]> emission transaction mile local <your_wallet_name> password <xxxx>
 ```
 Will lock MILE and issue XDR.
 
 ```
-emission transaction xdr local <your_wallet_name> password <xxxx>
+[chaos@mile]> emission transaction xdr local <your_wallet_name> password <xxxx>
 ```
 Will unlock MILE with XDR.
 
 ### Update emission
 
 ```
-update emission transaction local|node wallet <wallet_name> [password <password>]
+[chaos@mile]> update emission transaction local|node wallet <wallet_name> [password <password>]
 ```
 Where:<br> 
 `local` - local wallet<br>
@@ -490,7 +494,7 @@ In case MILE/XDR rate has grown this command will emit additional XDR with your 
 ### Transfer asset 
 
 ```
-transfer asset transaction [mile|xdr] from local|node <wallet_names> to <public_address> amount <amount> [password <password>] [memo <data>]
+[chaos@mile]> transfer asset transaction [mile|xdr] from local|node <wallet_names> to <public_address> amount <amount> [password <password>] [memo <data>]
 ```
 Where:<br> 
 `mile` - transfer MILE tokens<br>
@@ -512,7 +516,7 @@ This command will transfer selected assets to the indicated wallet.
 ### Post token rate
 
 ```
-post token rate transaction local|node wallet <wallet_name> amount <amount> [password <password>]
+[chaos@mile]> post token rate transaction local|node wallet <wallet_name> amount <amount> [password <password>]
 ```
 Where:<br> 
 `local` - local wallet<br>
@@ -528,12 +532,12 @@ This command will post your vote for the next MILE/XDR rate. You can vote only o
 ### Get token rate
 
 ```
-get token rate transaction local|node wallet <wallet_name> block <blockId> amount <amount> [password <password>]
+[chaos@mile]> get token rate transaction local|node wallet <wallet_name> block <blockId> amount <amount> [password <password>]
 ```
 **This option is for development purposes**
 
 ## Exit shell
 
 ```
-exit
+[chaos@mile]> exit
 ```
