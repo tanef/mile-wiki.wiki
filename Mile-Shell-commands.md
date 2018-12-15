@@ -247,7 +247,7 @@ Output:
 * [`get wallet transaction key <public_address> count <count>`](#get-wallet-transactions-by-public-key)
 * [`get blockchain state`](#blockchain-state)
 * [`get blockchain info`](#get-blockchain-info)
-* [`get blockchain nodes`](#get-blockchain-nodes)
+* [`get blockchain nodes`](#get-list-of-nodes)
 * [`get blockchain current block id`](#get-current-block-id)
 * [`get block by digest <Digest>`](#get-block-by-digest)
 * [`get block by id <N>`](#get-block-by-id)
