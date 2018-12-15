@@ -8,7 +8,7 @@ Create mile.repo file...
 ```
 $ vi /etc/yum.repos.d/mile.repo
 ```
-...and write the following content to the file:
+...and insert the following content to the file:
 ```
 [mile]
 name=Mile Unity Foundation
