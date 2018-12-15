@@ -30,11 +30,6 @@ By default the connection will be established through raw protocol (JSON-RPC ove
 
 Open mile.conf file and modify options:
 
-* `--http_server`<br>
-* `--http_server_address=0.0.0.0`
-* `--http_server_port=<http port>`, where `<http port>` is any unreserved port starting from 1024 (for port with order number lower than 1024 you should should configure firewall to open the port)<br>
-* `--http_server_cert=i.mile.global.pem` (optional, used for HTTPS connections)
-
 ```
 $ vim /etc/mile/mile.conf
 ```
@@ -53,6 +48,14 @@ DEBUG="--debug_level=error"
 LOGFILE="/var/log/mile/mile.log"
 ```
 
+Where:
+
+* `--http_server` - enables HTTP/HTTPS server<br>
+* `--http_server_address=0.0.0.0`
+* `--http_server_port=<http port>`, where `<http port>` is any unreserved port starting from 1024. *Firewall should be properly configured to open port if port number lower than 1024*<br>
+* `--http_server_cert=i.mile.global.pem` - (optional) certificate file, used for HTTPS connections
+
+
 ### Launch Mile Shell through the HTTP/HTTPS protocol
 
 ```
@@ -60,8 +63,8 @@ $ shell.chaos -i <http(s)://your.node.address> -p <http.port>
 ```
 
 Where:<br>
-`<http(s)://your.node.address>` — your node host address (for launching on node host use 0.0.0.0 or 127.0.0.1; for launching on remote host use node address).<br>
-`<http.port>` — the unreserved port specified in mile.conf file (e.g. 4011).
+`<http(s)://your.node.address>` — your node host address (for launching on node host use 0.0.0.0 or 127.0.0.1).<br>
+`<http.port>` — the unreserved port specified in `mile.conf` file (e.g. 4011).
 
 ### Launch Mile Shell through the TCP protocol
 
