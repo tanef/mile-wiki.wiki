@@ -28,7 +28,7 @@ Public Key : "xxx"
 If you already have a wallet:
 
 ```
-create local wallet from keys <wallet_name> public key <public_key> private key <private_key> [password <password>]
+[chaos@mile]> create local wallet from keys <wallet_name> public key <public_key> private key <private_key> [password <password>]
 ```
 Where:<br>
 `<wallet_name>` – wallet name you want to set<br>
