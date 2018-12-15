@@ -420,7 +420,7 @@ Output: transaction digest.
 
 To register a node you need to lock 10 000—100 000 XDR on the node. 
 
-This command will register an [active node](mile-node-documentation#active-consesus-node) on specified IP address with selected amount of XDR as a deposit with no commission fee for this transaction. 
+This command will register an [active node](mile-node-documentation#active-consensus-node) on specified IP address with selected amount of XDR as a deposit with no commission fee for this transaction. 
 
 The amount of XDR set during registration will be locked in the wallet, therefore it will not be possible to make any transactions with this amount unless you unregister the node (commission fee of 10 XDR is charged for that operation).
 
